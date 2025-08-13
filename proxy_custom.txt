@@ -1,2 +1,3 @@
 payload:
     - '+.lokalise.com'
+    - '+.brainrobotics.com'
