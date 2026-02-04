@@ -2,3 +2,4 @@ payload:
     - '.lokalise.com'
     - '.brainrobotics.com'
     - '.freedomain.one'
+    - 'anyrouter.top'
