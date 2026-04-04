@@ -1,5 +1,35 @@
 payload:
-    - '.augmentcode.com' 
-    - '.claude.com'
-    - '.claude.ai'
-    - '.augmentcode.com'
+  - DOMAIN-SUFFIX,augmentcode.com
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,challenges.cloudflare.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  # payment
+  - DOMAIN-SUFFIX,stripe.com
+  # register
+  - DOMAIN-SUFFIX,arkoselabs.com
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  # ChatGPT client
+  - PROCESS-NAME,ChatGPT
+  - PROCESS-NAME,ChatGPTHelper
+  # ChatGPT Atlas
+  - PROCESS-NAME,ChatGPT Atlas
+  - PROCESS-NAME,ChatGPT Atlas (Service)
+  - PROCESS-NAME,ChatGPT Atlas (Renderer)
+  - PROCESS-NAME,ChatGPT Atlas (GPU)
+  # Codex client
+  - PROCESS-NAME,Codex
+  - PROCESS-NAME,codex
+  - PROCESS-NAME,Codex Helper
+  - DOMAIN,gemini.google.com
+  # claude
+  - DOMAIN,servd-anthropic-website.b-cdn.net
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claudemcpclient.com
+  - DOMAIN-KEYWORD,claude
+  - DOMAIN-KEYWORD,anthropic
