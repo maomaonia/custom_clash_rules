@@ -33,3 +33,72 @@ payload:
   - DOMAIN-SUFFIX,claudemcpclient.com
   - DOMAIN-KEYWORD,claude
   - DOMAIN-KEYWORD,anthropic
+  # OpenAI / ChatGPT
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN,ai.com
+  - DOMAIN,cdn.auth0.com
+  - DOMAIN,openaiapi-site.azureedge.net
+  - DOMAIN-KEYWORD,openai
+
+  # Anthropic / Claude
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-KEYWORD,claude
+  
+  # xAI / Grok
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok.com
+  
+  # Cursor & AI 编程工具
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,cursorapi.com
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN,api.githubcopilot.com
+  - DOMAIN,copilot-proxy.githubusercontent.com
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,windsurf.ai
+  - DOMAIN-SUFFIX,v0.dev
+  
+  # Microsoft Copilot
+  - DOMAIN-SUFFIX,copilot.microsoft.com
+  - DOMAIN,sydney.bing.com
+  - DOMAIN,edgeservices.bing.com
+  
+  # Poe / Quora
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,poecdn.net
+
+  # Mistral AI & Groq & Cohere
+  - DOMAIN-SUFFIX,mistral.ai
+  - DOMAIN-SUFFIX,groq.com
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,cohere.ai
+
+  # Meta AI
+  - DOMAIN-SUFFIX,meta.ai
+
+  # Midjourney & 图像/视频生成
+  - DOMAIN-SUFFIX,midjourney.com
+  - DOMAIN-SUFFIX,runwayml.com
+  - DOMAIN-SUFFIX,luma.ai
+  - DOMAIN-SUFFIX,lumalabs.ai
+  - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,udio.com
+  - DOMAIN-SUFFIX,elevenlabs.io
+  - DOMAIN-SUFFIX,civitai.com
+  - DOMAIN-SUFFIX,leonardo.ai
+
+  # 聚合 API 与开源模型平台
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,fireworks.ai
